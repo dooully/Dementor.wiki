@@ -2,7 +2,7 @@
 ### 1. 빌드하기
 > 프레임워크 프로젝트를 선택한 후 build_framwork를 선택한후 실행하면 Desktop(바탕화면)에 DementorAuth.framework가 생성됩니다.
 
-![build](./img/build-1.png)
+![build](https://github.com/dooully/Dementor/blob/master/img/build-1.png)
 
 
 
@@ -33,12 +33,12 @@ Architectures in the fat file: DementorAuth.framework/DementorAuth are: <font co
 ####  1.1 Project-Build Setting 설정
 > 'Project - Build Settings'에서 'Allow Non-modular Includes in Framework Modules' 값을 YES로 설정합니다.
 
-![build](./img/sdk-1.png)
+![build](https://github.com/dooully/Dementor/blob/master/img/sdk-1.png)
 
 ##### 1.4 DementorAuth.framework 추가
 > 'Project-General'에서 'Embedded Binaries'에 DementorAuth.framework를 추가한다. 정상적으로 추가 되었을 경우, 아래와 같이 추가 됩니다.
 
-![import](./img/sdk-2.png)
+![import](https://github.com/dooully/Dementor/blob/master/img/sdk-2.png)
 
 
 
@@ -138,7 +138,7 @@ Callback 메소드 구현
  32bit/64bit 합쳐진 framework의 경우 App Store에 배포 할때 에러가 발생하게 됩니다. 따라서 아래 스크립트를 이용해서 빌드시에 필요한 framework만 빌드하도록 합니다.
 
 - Target -> Build Phases -> Run Script를 추가합니다.
-![merge](./img/sdk-3.png)
+![merge](https://github.com/dooully/Dementor/blob/master/img/sdk-3.png)
 - Run Script 부분에 아래 스크립트를 추가합니다.
 
 ```javascript
