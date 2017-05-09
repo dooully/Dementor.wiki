@@ -1,4 +1,4 @@
-#DEMENTOR IOS SDK 빌드 하기
+# DEMENTOR IOS SDK 빌드 하기
 ### 1. 빌드하기
 > 프레임워크 프로젝트를 선택한 후 build_framwork를 선택한후 실행하면 Desktop(바탕화면)에 DementorAuth.framework가 생성됩니다.
 
