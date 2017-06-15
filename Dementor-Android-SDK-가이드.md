@@ -87,8 +87,15 @@ void auth (Context ctx, String CTN, String deviceID, String title, OnDementerFin
 - ``title`` 	: Activity의 상단 타이틀바에 표시되는 타이틀명
 - ``listener``	: 디멘터 라이브러리에서 최종 작업 작업이 끝났음을 알리는 Interface
 
+#### 2.6 이벤트 콜백 등록
 
-#### 2.6 OnDementorFinishedListener 이벤트
+```java
+void setOnDementorStatusListener (OnDementorStatusListener listener)
+```
+- ``listener``	: 디멘터 라이브러리에서 최종 작업 작업이 끝났음을 알리는 Interface
+
+
+#### 2.7 OnDementorFinishedListener 이벤트
 ```java
 void onDementorCreate(Activity activity);
 ```
@@ -126,7 +133,7 @@ void onBack(Activity activity);
     -	``message`` : 서버에서 내려준 메세지
 
 
-#### 2.7 DementorConnectRetry 인터페이스
+#### 2.8 DementorConnectRetry 인터페이스
 > 통신 실패시 통신을 재시도하기 위한 Interface
 
 * 마지막 진행된 통신을 다시 시도
@@ -134,7 +141,7 @@ void onBack(Activity activity);
  void retry();
 ```
 
-#### 2.8 기타 메소드
+#### 2.9 기타 메소드
 ```java
 String getUrlString();
 String getDementorVersion();
